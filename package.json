@@ -1,0 +1,22 @@
+{
+  "name": "node-app",
+  "version": "1.0.0",
+  "description": "Node.js application with comprehensive testing",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "jest --coverage --verbose",
+    "test:unit": "jest tests/unit --coverage --verbose",
+    "test:integration": "jest tests/integration --coverage --verbose"
+  },
+  "keywords": ["nodejs", "express", "testing", "jest"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "supertest": "^6.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
